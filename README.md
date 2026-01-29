@@ -53,14 +53,6 @@ The following steps were carried out:
 
 ---
 
-## How to Run the Project
-
-1. Clone this repository.  
-2. Open `income_analysis.ipynb` in Jupyter Notebook.  
-3. Run all cells to reproduce the analysis.
-
----
-
 ## Author
 
 Student project for data analysis and visualization practice.
